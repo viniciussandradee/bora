@@ -38,3 +38,12 @@ Não faz parte do MVP, mas registrado aqui porque é alinhado ao objetivo de car
 Notas de Uso deste Roadmap
     • Ao final de cada sessão de trabalho relevante, atualizar os itens concluídos (⬜ → ✔) e registrar no Log de Desenvolvimento do DESENVOLVIMENTO.md. 
     • Reordenar fases é permitido se a necessidade real do projeto indicar isso — mas qualquer reordenação deve vir acompanhada de uma justificativa técnica registrada no DESENVOLVIMENTO.md, seguindo a filosofia de "decisões encerradas após consenso". 
+
+✔ Definir estrutura de pastas inicial do backend
+✔ Configurar ambiente virtual Python para o Bora
+✔ Primeira aplicação Flask funcional ("Hello, Bora!")
+✔ Modelagem inicial da entidade Evento
+✔ Decisão de persistência: JSON na fase inicial
+✔ Criar requirements.txt inicial
+✔ Primeiro commit do Bora no Git
+⬜ Definir validação de dados no Flask

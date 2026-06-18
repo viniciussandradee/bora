@@ -136,3 +136,9 @@ dataclass como solução de modelagem no lugar do Pydantic
 Persistência inicial em JSON com escrita segura via arquivo .tmp
 Glossário criado e será atualizado conforme o projeto evoluir
 
+Encerramento da sessão 2026-06-18:
+- v0.1.0 commitada e publicada no GitHub
+- Repositório: https://github.com/viniciussandradee/bora
+- Branch principal: main
+- README.md criado com seção de colaboração com IA
+- Próxima sessão começa pela decisão de validação de dados no Flask (único item pendente da Fase 0)
